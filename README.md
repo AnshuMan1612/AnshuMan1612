@@ -44,6 +44,8 @@
 ## 📈 GitHub Stats
 
 ![Anshuman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnshuMan1612&show_icons=true&hide_border=true&count_private=true&theme=react)
+![Anshuman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnshuMan1612&show_icons=true&theme=radical)
+![Metrics](https://raw.githubusercontent.com/AnshuMan1612/AnshuMan1612/main/github-metrics.svg)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AnshuMan1612&layout=compact&hide_border=true&theme=react)
 
 ---
